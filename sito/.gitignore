@@ -1,0 +1,23 @@
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Copie non usate dalla pagina (restano in locale)
+assets/diagrammi/Flusso-P1-estensione.svg
+assets/diagrammi/Flusso-P2-app-mobile.svg
+assets/diagrammi/TDH-azioni.svg
+assets/diagrammi/TDH-oggetti.svg
+assets/img/P1-03-suggerimento-prima-di-inviare.png
+assets/img/P1-04-configurazione-stagno.png
+assets/img/P1-05-avviso-stagno-quasi-vuoto.png
+assets/img/P2-02-home-widget-e-notifica.png
+assets/screens/ov-il-tuo-stagno.png
+assets/screens/ov-quando-e-come.png
+assets/screens/ov-riepilogo.png
+assets/screens/ov-stima-12-gocce.png
+assets/screens/ov-video.png
+assets/screens/t1-dettaglio-stima.png
+assets/screens/t3-preferenze-salvate.png
+
+# Cache locale del controllo di design
+.impeccable/
